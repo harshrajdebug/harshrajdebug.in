@@ -1,5 +1,4 @@
 [
-["kubeflow/hub", 3521, "fix(core): check the model references of an inference service", "https://github.com/kubeflow/hub/pull/3521"],
 ["kubeflow/spark-operator", 3296, "fix(controller): keep driver ingress service names within the DNS label limit", "https://github.com/kubeflow/spark-operator/pull/3296"],
 ["kubeedge/kubeedge", 7307, "metamanager: fall back to the cached service account token when refresh fails", "https://github.com/kubeedge/kubeedge/pull/7307"],
 ["prowler-cloud/prowler", 13206, "fix(ec2): check managed prefix list entries in security group exposure checks", "https://github.com/prowler-cloud/prowler/pull/13206"],
