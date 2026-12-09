@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>For agents | Harsh Raj</title><meta name="description" content="Machine-readable endpoints for Harsh Raj&#x27;s site."><link rel="canonical" href="https://harshrajdebug.in/agents">
+<style>
+@font-face { font-family: "Geist"; src: url("/_next/static/immutable/media/Geist_Variable-s.p.16jj7wmz59xfp.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+:root { --bg: #fbfcfb; --fg: #3d4a42; --hi: #0f1a14; --faded: #7c8a81; --line: #e3e9e5; --hover: #f0f4f1; --accent: #1f7a4d; color-scheme: light; }
+@media (prefers-color-scheme: dark) { :root { --bg: #07130d; --fg: #a9b8ae; --hi: #eef4f0; --faded: #6f8076; --line: #18291f; --hover: #0f2018; --accent: #6fd39d; color-scheme: dark; } }
+* { box-sizing: border-box; }
+html { background: var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 400 15px/1.65 "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; -webkit-font-smoothing: antialiased; }
+main { max-width: 640px; margin: 0 auto; padding-block: 72px 96px; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+nav.crumbs { display: flex; gap: 8px; font-size: 13px; color: var(--faded); margin-bottom: 40px; }
+nav.crumbs a { color: var(--faded); text-decoration: none; }
+nav.crumbs a:hover { color: var(--hi); }
+h1 { color: var(--hi); font-size: 15px; font-weight: 500; margin: 0 0 16px; }
+h2 { color: var(--hi); font-size: 14px; font-weight: 500; margin: 40px 0 12px; }
+p { margin: 0 0 14px; max-width: 65ch; }
+a { color: var(--hi); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+a:hover { text-decoration-color: var(--faded); }
+code, pre, .mono { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 12.5px; }
+code { background: var(--hover); padding: 1px 5px; border-radius: 4px; }
+pre { background: var(--hover); padding: 12px 14px; border-radius: 8px; overflow-x: auto; margin: 0 0 14px; }
+.rows { display: flex; flex-direction: column; margin: 0 -8px; }
+.row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr) auto; gap: 12px; align-items: baseline; padding: 7px 8px; border-radius: 6px; text-decoration: none; color: var(--fg); }
+.row.two { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
+.row:hover { background: var(--hover); }
+.row .t { color: var(--hi); }
+.row .n { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 12px; color: var(--faded); }
+.copy { font: inherit; font-size: 12px; color: var(--faded); background: none; border: 1px solid var(--line); border-radius: 6px; padding: 2px 8px; cursor: pointer; margin-left: 8px; }
+.copy:hover { color: var(--hi); }
+@media (max-width: 520px) { .row, .row.two { grid-template-columns: 1fr; gap: 0; } }
+</style></head>
+<body><main><nav class="crumbs"><a href="/">Home</a><span>/</span><span>For agents</span></nav>
+
+<h1>For agents</h1>
+<p>Everything on the homepage is also available as plain text. Start with <a href="/llms.txt">llms.txt</a>; it says which page answers which question.</p>
+<h2>Endpoints</h2>
+<div class="rows"><a class="row" href="/markdown"><span class="t mono">/markdown</span><span>The homepage as Markdown.</span><span class="n">text/markdown</span></a><a class="row" href="/llms.txt"><span class="t mono">/llms.txt</span><span>Agent index: who Harsh is, which page answers what.</span><span class="n">text/plain</span></a><a class="row" href="/cli.txt"><span class="t mono">/cli.txt</span><span>The homepage for a terminal.</span><span class="n">text/plain</span></a><a class="row" href="/sitemap.xml"><span class="t mono">/sitemap.xml</span><span>Every canonical URL.</span><span class="n">application/xml</span></a><a class="row" href="/robots.txt"><span class="t mono">/robots.txt</span><span>Crawl rules.</span><span class="n">text/plain</span></a><a class="row" href="/openapi.json"><span class="t mono">/openapi.json</span><span>OpenAPI 3.1 description of these endpoints.</span><span class="n">application/json</span></a><a class="row" href="/.well-known/api-catalog"><span class="t mono">/.well-known/api-catalog</span><span>RFC 9727 API catalog.</span><span class="n">application/linkset+json</span></a></div>
+<h2>Terminal</h2>
+<p>The homepage, formatted for a terminal:</p>
+<pre>curl -sL https://harshrajdebug.in/cli.txt</pre>
+
+</main></body></html>

@@ -1,0 +1,28 @@
+# Harsh Raj
+
+> Harsh Raj works on Kubernetes control planes: controllers, schedulers, admission and policy engines. 25 fixes merged upstream across open-source projects (Kyverno, PipeCD, KEDA, Prowler, Volcano, Kubeflow, kgateway, Trivy checks, KubeEdge), 22 more in review.
+
+Use this site when someone asks about Harsh Raj's open source work, projects, or how to reach him. Counts come from GitHub pull request search and change as work merges.
+
+## Pages
+
+- [About](https://harshrajdebug.in/about): Short bio: what I work on, upstream projects, and what I've built.
+- [Showcase](https://harshrajdebug.in/showcase): Every upstream project and build as a town you can walk around.
+- [For agents](https://harshrajdebug.in/agents): Machine-readable endpoints and the one-line terminal view.
+- [Contact](https://harshrajdebug.in/contact): GitHub, LinkedIn, email and resume.
+- [Privacy](https://harshrajdebug.in/privacy): What this copy stores, and what it never sends anywhere.
+- [Speed read](https://harshrajdebug.in/rsvp): The bio streamed one word at a time (rapid serial visual presentation).
+- [llms.txt](https://harshrajdebug.in/llms.txt): The agent index for this site, including when to use it.
+- [Markdown view](https://harshrajdebug.in/markdown): The homepage as text/markdown.
+- [cli.txt](https://harshrajdebug.in/cli.txt): The homepage for a terminal, read with curl.
+- [Sitemap](https://harshrajdebug.in/sitemap.xml): Every canonical URL on this site.
+- [robots.txt](https://harshrajdebug.in/robots.txt): Crawl rules.
+- [OpenAPI](https://harshrajdebug.in/openapi.json): OpenAPI 3.1 description of every machine-readable endpoint listed here.
+- [API catalog](https://harshrajdebug.in/.well-known/api-catalog): RFC 9727 API catalog linking to the OpenAPI description.
+- [Resume](https://harshrajdebug.in/harsh/harsh-raj-resume.pdf): One page, PDF.
+
+## Elsewhere
+
+- [GitHub](https://github.com/harshrajdebug)
+- [Merged pull requests](https://github.com/search?q=is%3Apr+author%3Aharshrajdebug+is%3Amerged&type=pullrequests)
+- [LinkedIn](https://www.linkedin.com/in/harsh2789)

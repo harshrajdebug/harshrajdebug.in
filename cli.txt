@@ -1,0 +1,37 @@
+
+  [1mHarsh Raj[0m  [2mharshrajdebug.in[0m
+
+  I work on Kubernetes control planes: controllers, schedulers, admission
+  and policy engines, and the failure modes that only show up once a
+  cluster is actually running.
+
+  [1mHighlights[0m
+  [32m→[0m 25 fixes merged upstream across open-source projects, 22 more in review
+  [32m→[0m Six merged fixes to Kyverno, the Kubernetes policy engine
+  [32m→[0m Eight merged fixes to PipeCD, the continuous delivery platform
+  [32m→[0m Fixed a controller crash loop in Volcano set off by one config typo
+  [32m→[0m Fixed a gRPC connection leak in KEDA, merged with tests
+  [32m→[0m Made kgateway TLS work for backends without a DNS name
+
+  [1mUpstream[0m
+  Kyverno       [2mPolicy engine               [0m[36m6 merged[0m
+  PipeCD        [2mContinuous delivery         [0m[36m8 merged[0m
+  KEDA          [2mEvent-driven autoscaling    [0m[36m2 merged[0m
+  Prowler       [2mCloud security checks       [0m[36m2 merged[0m
+  Volcano       [2mBatch scheduling            [0m[36m1 merged[0m
+  Kubeflow      [2mML training on Kubernetes   [0m[36m3 merged[0m
+  kgateway      [2mGateway API and Envoy       [0m[36m1 merged[0m
+  Trivy checks  [2mMisconfiguration checks     [0m[36m1 merged[0m
+  KubeEdge      [2mEdge computing              [0m[36m1 merged[0m
+
+  [1mBuilt[0m
+  sigstore-guard         [2madmits a pod only when its images carry an accepted Sigstore signature[0m
+  aws-misconfig-scanner  [2mread-only scanner, 32 checks mapped to CIS AWS Foundations[0m
+  phishnet               [2mcross-modal attention model for explainable phishing detection[0m
+
+  [1mConnect[0m
+  GitHub    [36mhttps://github.com/harshrajdebug[0m
+  LinkedIn  [36mhttps://www.linkedin.com/in/harsh2789[0m
+  Email     harshrajdebug (at) gmail.com
+  Resume    [36mhttps://harshrajdebug.in/harsh-raj-resume.pdf[0m
+

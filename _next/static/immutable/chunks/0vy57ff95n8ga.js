@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,54255,a=>{"use strict";var b=a.i(5986),c=a.i(87878);a.s(["default",0,({error:a})=>((0,c.useEffect)(()=>{console.error(a)},[a]),(0,b.jsx)("div",{children:(0,b.jsx)("p",{children:"Oh no, something went wrong... maybe refresh?"})}))])}]);

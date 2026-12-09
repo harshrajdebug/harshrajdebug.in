@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact | Harsh Raj</title><meta name="description" content="How to reach Harsh Raj."><link rel="canonical" href="https://harshrajdebug.in/contact">
+<style>
+@font-face { font-family: "Geist"; src: url("/_next/static/immutable/media/Geist_Variable-s.p.16jj7wmz59xfp.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+:root { --bg: #fbfcfb; --fg: #3d4a42; --hi: #0f1a14; --faded: #7c8a81; --line: #e3e9e5; --hover: #f0f4f1; --accent: #1f7a4d; color-scheme: light; }
+@media (prefers-color-scheme: dark) { :root { --bg: #07130d; --fg: #a9b8ae; --hi: #eef4f0; --faded: #6f8076; --line: #18291f; --hover: #0f2018; --accent: #6fd39d; color-scheme: dark; } }
+* { box-sizing: border-box; }
+html { background: var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 400 15px/1.65 "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; -webkit-font-smoothing: antialiased; }
+main { max-width: 640px; margin: 0 auto; padding-block: 72px 96px; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+nav.crumbs { display: flex; gap: 8px; font-size: 13px; color: var(--faded); margin-bottom: 40px; }
+nav.crumbs a { color: var(--faded); text-decoration: none; }
+nav.crumbs a:hover { color: var(--hi); }
+h1 { color: var(--hi); font-size: 15px; font-weight: 500; margin: 0 0 16px; }
+h2 { color: var(--hi); font-size: 14px; font-weight: 500; margin: 40px 0 12px; }
+p { margin: 0 0 14px; max-width: 65ch; }
+a { color: var(--hi); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+a:hover { text-decoration-color: var(--faded); }
+code, pre, .mono { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 12.5px; }
+code { background: var(--hover); padding: 1px 5px; border-radius: 4px; }
+pre { background: var(--hover); padding: 12px 14px; border-radius: 8px; overflow-x: auto; margin: 0 0 14px; }
+.rows { display: flex; flex-direction: column; margin: 0 -8px; }
+.row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr) auto; gap: 12px; align-items: baseline; padding: 7px 8px; border-radius: 6px; text-decoration: none; color: var(--fg); }
+.row.two { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
+.row:hover { background: var(--hover); }
+.row .t { color: var(--hi); }
+.row .n { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 12px; color: var(--faded); }
+.copy { font: inherit; font-size: 12px; color: var(--faded); background: none; border: 1px solid var(--line); border-radius: 6px; padding: 2px 8px; cursor: pointer; margin-left: 8px; }
+.copy:hover { color: var(--hi); }
+@media (max-width: 520px) { .row, .row.two { grid-template-columns: 1fr; gap: 0; } }
+</style></head>
+<body><main><nav class="crumbs"><a href="/">Home</a><span>/</span><span>Contact</span></nav>
+
+<h1>Contact</h1>
+<p>The open source work happens on GitHub, and the pull requests are the fullest record of it.</p>
+<div class="rows">
+<a class="row two" href="https://github.com/harshrajdebug" target="_blank" rel="noopener noreferrer"><span class="t">GitHub</span><span>@harshrajdebug</span></a>
+<a class="row two" href="https://www.linkedin.com/in/harsh2789" target="_blank" rel="noopener noreferrer"><span class="t">LinkedIn</span><span>@harsh2789</span></a>
+<div class="row two"><span class="t">Email</span><span><span id="mail">harshrajdebug (at) gmail.com</span><button class="copy" type="button" id="copy">copy</button></span></div>
+<a class="row two" href="/harsh/harsh-raj-resume.pdf"><span class="t">Resume</span><span>One page, PDF</span></a>
+</div>
+<script>
+document.getElementById('copy').addEventListener('click', async function () {
+  var b = this, addr = 'harshrajdebug' + '@' + 'gmail.com';
+  try { await navigator.clipboard.writeText(addr); b.textContent = 'copied'; }
+  catch (e) { var r = document.createRange(); r.selectNodeContents(document.getElementById('mail')); var s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = 'select + copy'; }
+  setTimeout(function () { b.textContent = 'copy'; }, 2000);
+});
+</script>
+
+</main></body></html>

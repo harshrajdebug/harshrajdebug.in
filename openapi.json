@@ -1,0 +1,93 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Harsh Raj",
+    "version": "1.0.0",
+    "description": "Read-only, machine-readable views of Harsh Raj's site."
+  },
+  "servers": [
+    {
+      "url": "https://harshrajdebug.in"
+    }
+  ],
+  "paths": {
+    "/markdown": {
+      "get": {
+        "summary": "The homepage as Markdown.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/markdown": {}
+            }
+          }
+        }
+      }
+    },
+    "/llms.txt": {
+      "get": {
+        "summary": "Agent index: who Harsh is, which page answers what.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {}
+            }
+          }
+        }
+      }
+    },
+    "/cli.txt": {
+      "get": {
+        "summary": "The homepage for a terminal.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {}
+            }
+          }
+        }
+      }
+    },
+    "/sitemap.xml": {
+      "get": {
+        "summary": "Every canonical URL.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/xml": {}
+            }
+          }
+        }
+      }
+    },
+    "/robots.txt": {
+      "get": {
+        "summary": "Crawl rules.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {}
+            }
+          }
+        }
+      }
+    },
+    "/.well-known/api-catalog": {
+      "get": {
+        "summary": "RFC 9727 API catalog.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/linkset+json": {}
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+[
+ [
+  "/about",
+  "About",
+  "Short bio: what I work on, upstream projects, and what I've built."
+ ],
+ [
+  "/showcase",
+  "Showcase",
+  "Every upstream project and build as a town you can walk around."
+ ],
+ [
+  "/agents",
+  "For agents",
+  "Machine-readable endpoints and the one-line terminal view."
+ ],
+ [
+  "/contact",
+  "Contact",
+  "GitHub, LinkedIn, email and resume."
+ ],
+ [
+  "/privacy",
+  "Privacy",
+  "What this copy stores, and what it never sends anywhere."
+ ],
+ [
+  "/rsvp",
+  "Speed read",
+  "The bio streamed one word at a time (rapid serial visual presentation)."
+ ],
+ [
+  "/llms.txt",
+  "llms.txt",
+  "The agent index for this site, including when to use it."
+ ],
+ [
+  "/markdown",
+  "Markdown view",
+  "The homepage as text/markdown."
+ ],
+ [
+  "/cli.txt",
+  "cli.txt",
+  "The homepage for a terminal, read with curl."
+ ],
+ [
+  "/sitemap.xml",
+  "Sitemap",
+  "Every canonical URL on this site."
+ ],
+ [
+  "/robots.txt",
+  "robots.txt",
+  "Crawl rules."
+ ],
+ [
+  "/openapi.json",
+  "OpenAPI",
+  "OpenAPI 3.1 description of every machine-readable endpoint listed here."
+ ],
+ [
+  "/.well-known/api-catalog",
+  "API catalog",
+  "RFC 9727 API catalog linking to the OpenAPI description."
+ ],
+ [
+  "/harsh/harsh-raj-resume.pdf",
+  "Resume",
+  "One page, PDF."
+ ]
+]

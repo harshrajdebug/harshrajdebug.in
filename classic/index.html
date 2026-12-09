@@ -1,0 +1,87 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1">
+    <link rel="stylesheet" href="element.css">
+    <title>Harsh Raj</title>
+    <meta name="description" content="Harsh Raj works on Kubernetes control planes: controllers, schedulers, admission and policy engines, and fixes them upstream.">
+    <link rel="canonical" href="https://harshrajdebug.in/">
+  </head>
+  <body>
+    <header>
+      <g-row>
+        <g-col>
+          <h1>Harsh Raj</h1>
+          <h4>Kubernetes Control Planes, Policy Engines, Upstream Fixes</h4>
+        </g-col>
+      </g-row>
+    </header>
+
+
+    <h2>Current</h2>
+
+    <p>
+      <a href="https://github.com/kyverno/kyverno/pulls?q=is%3Apr+author%3Aharshrajdebug+is%3Amerged">Kyverno</a> - Six merged fixes to the Kubernetes policy engine.
+    </p>
+
+    <p>
+      <a href="https://github.com/pipe-cd/pipecd/pulls?q=is%3Apr+author%3Aharshrajdebug+is%3Amerged">PipeCD</a> - Eight merged fixes to a continuous delivery platform, including rollbacks that reported success while the old revision kept running, and Terraform stages that left the state locked.
+    </p>
+
+    <p>
+      <a href="https://github.com/kedacore/keda/pull/8193">KEDA</a> - Fixed a gRPC connection leak in the event-driven autoscaler, merged with tests.
+    </p>
+
+    <p>
+      <a href="https://github.com/volcano-sh/volcano/pull/6057">Volcano</a> - Fixed a crash loop in the batch scheduler, set off by one typo in the <a href="https://github.com/volcano-sh/volcano/issues/6049">HyperNode discovery config</a>: the Job, Queue and PodGroup controllers all went down with it.
+    </p>
+
+    <p>
+      <a href="https://github.com/harshrajdebug/sigstore-guard">sigstore-guard</a> - an admission webhook that only lets in pods whose images are signed
+      <br><small>(25 fixes merged upstream, 22 more in review)</small>
+    </p>
+
+    <p>
+      <a href="https://github.com/kgateway-dev/kgateway/pull/14760">kgateway</a> - Made TLS verification work for backends that are <em>not</em> identified by a DNS name. (merged)
+    </p>
+
+    <h2>Contact</h2>
+
+    <g-row>
+      <g-col>
+        Email
+      </g-col>
+      <g-col>
+        harshrajdebug (at) gmail.com
+      </g-col>
+    </g-row>
+
+    <g-row>
+      <g-col>
+        Github
+      </g-col>
+      <g-col>
+        <a href="https://github.com/harshrajdebug">@harshrajdebug</a>
+      </g-col>
+    </g-row>
+
+    <g-row>
+      <g-col>
+        LinkedIn
+      </g-col>
+      <g-col>
+        <a href="https://www.linkedin.com/in/harsh2789">harsh2789</a>
+      </g-col>
+    </g-row>
+
+    <g-row>
+      <g-col>
+        Resume
+      </g-col>
+      <g-col>
+        <a href="harsh-raj-resume.pdf">PDF</a>
+      </g-col>
+    </g-row>
+  </body>
+</html>

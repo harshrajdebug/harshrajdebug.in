@@ -1,0 +1,19 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://harshrajdebug.in/",
+      "service-desc": [
+        {
+          "href": "https://harshrajdebug.in/openapi.json",
+          "type": "application/json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://harshrajdebug.in/agents",
+          "type": "text/html"
+        }
+      ]
+    }
+  ]
+}
