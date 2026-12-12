@@ -3,11 +3,21 @@
 nav[class*="--dock-bg"]{display:none!important}
 .fixed.top-6.right-6:has([data-hat-perch]){display:none!important}
 #theme-switch,#site-resume{position:fixed;top:24px;z-index:20;display:flex;gap:8px}
-#theme-switch{right:24px}
+#theme-switch{right:24px;flex-direction:column;align-items:flex-end}
 #site-resume{left:104px}
 #theme-switch button,#site-resume a{box-sizing:border-box;margin:0;font:inherit;text-decoration:none;padding:0;cursor:pointer;height:32px;min-width:32px;display:grid;place-items:center;color:var(--city-ink-soft);transition:color .15s}
+#theme-switch .ts-trigger{display:flex;align-items:center;gap:4px;padding:0 8px!important}
+#theme-switch .ts-icon{display:grid;place-items:center}
+#theme-switch .ts-chev{width:10px!important;height:10px!important;transition:transform .15s}
+#theme-switch .ts-trigger[aria-expanded=true]{color:var(--city-ink);background:var(--city-paper-hover);box-shadow:inset 0 2px 0 var(--city-shadow);transform:translateY(1px)}
+#theme-switch .ts-trigger[aria-expanded=true] .ts-chev{transform:rotate(180deg)}
+#theme-switch .ts-menu{display:flex;flex-direction:column;padding:4px;gap:2px;min-width:132px;height:auto!important}
+#theme-switch .ts-menu[hidden]{display:none!important}
+#theme-switch .ts-menu button{display:flex;align-items:center;gap:8px;width:100%;padding:0 10px!important;font-size:12px;font-weight:500;line-height:1;border:0;background:none;border-radius:6px;text-align:left}
+#theme-switch .ts-menu button:hover,#theme-switch .ts-menu button:focus-visible{color:var(--city-ink);background:var(--city-paper-hover);outline:none}
+#theme-switch .ts-menu button[aria-checked=true]{color:var(--city-ink)}
+#theme-switch .ts-menu button[aria-checked=true]::after{content:"";margin-left:auto;width:6px;height:6px;border-radius:50%;background:currentColor}
 #site-resume a{display:flex;align-items:center;gap:6px;padding:0 10px!important;font-size:12px;font-weight:500;line-height:1}
 #theme-switch button:hover,#site-resume a:hover{color:var(--city-ink)}
-#theme-switch button[aria-pressed=true]{color:var(--city-ink);background:var(--city-paper-hover);box-shadow:inset 0 2px 0 var(--city-shadow);transform:translateY(1px)}
-#theme-switch button:focus-visible,#site-resume a:focus-visible{outline:2px solid var(--city-ink);outline-offset:2px}
+#theme-switch .ts-trigger:focus-visible,#site-resume a:focus-visible{outline:2px solid var(--city-ink);outline-offset:2px}
 #theme-switch svg,#site-resume svg{width:14px;height:14px}
