@@ -1,4 +1,5 @@
 [
+["davea42/libdwarf-code", 404, "Reject a CIE or FDE whose header runs past its end", "https://github.com/davea42/libdwarf-code/pull/404"],
 ["kubeflow/hub", 3521, "fix(core): check the model references of an inference service", "https://github.com/kubeflow/hub/pull/3521"],
 ["kubeflow/spark-operator", 3296, "fix(controller): keep driver ingress service names within the DNS label limit", "https://github.com/kubeflow/spark-operator/pull/3296"],
 ["kubeedge/kubeedge", 7307, "metamanager: fall back to the cached service account token when refresh fails", "https://github.com/kubeedge/kubeedge/pull/7307"],
